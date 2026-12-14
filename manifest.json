@@ -1,0 +1,10 @@
+{
+  "name": "MoneyFlow",
+  "short_name": "MoneyFlow",
+  "start_url": "/moneyflow-web/",
+  "scope": "/moneyflow-web/",
+  "display": "standalone",
+  "background_color": "#F4F5FB",
+  "theme_color": "#6366F1",
+  "icons": [{ "src": "/moneyflow-web/apple-touch-icon.png", "sizes": "1024x1024", "type": "image/png" }]
+}
